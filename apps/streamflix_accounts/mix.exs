@@ -34,7 +34,7 @@ defmodule StreamflixAccounts.MixProject do
       # Authentication
       {:guardian, "~> 2.4"},
       # Argon2id — OWASP #1 recommendation, memory-hard (RFC 9106)
-      {:argon2_elixir, "~> 4.1"},
+      {:argon2_elixir, "~> 5.0"},
 
       # MFA / TOTP
       {:nimble_totp, "~> 1.0"},
